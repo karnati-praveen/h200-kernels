@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.token
+.token
+.secrets/
+okc/
+
+# challenge starter file, not redistributed here
+muse_moe_w4a16_nvfp4.py
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/

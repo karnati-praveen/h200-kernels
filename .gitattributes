@@ -1,0 +1,2 @@
+# keep the scored files byte-identical on every platform
+* text=auto eol=lf

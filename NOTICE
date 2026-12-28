@@ -1,0 +1,20 @@
+H200 kernels for Muse Spark Open
+Copyright 2026 Karnati Praveen
+
+Licensed under the Apache License, Version 2.0.
+
+This repository includes code adapted from, or written against, other work:
+
+- SGLang (https://github.com/sgl-project/sglang), Apache License 2.0.
+  The submission files call SGLang's kernels, and the fallback path in the
+  MoE and decoder-layer files (_marlin_layer, _marlin_common, _experts_marlin)
+  follows SGLang's Marlin expert path.
+
+- Open Kernel Challenge starter files (https://openkernelchallenge.dev).
+  Function signatures and input classes follow the starter template.
+
+Ideas credited to published work:
+
+- The "muse_bf16_proj" guide and report on thethings.ai
+  (https://thethings.ai/p/okc/muse-bf16-proj-report). Storing weights in the
+  order the matrix instruction reads them follows the approach described there.
